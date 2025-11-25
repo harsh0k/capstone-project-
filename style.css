@@ -1,0 +1,487 @@
+html{
+  scroll-behavior: smooth;
+}
+
+h1 ,h2{
+  text-transform: uppercase;
+  text-align: center;
+}
+
+body{
+  margin: 0;
+  padding: 0;
+  background-color: #faf2f2;
+  font-family: Arial, sans-serif;
+}
+
+.Wanderlust{
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(
+    to right,
+    #fc72ff,
+    #8f68ff,
+    #487bff,
+    #8f68ff,
+    #fc72ff);
+  background-size: 200%;
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: animate-gradient 2s linear infinite;
+}
+
+@keyframes animate-gradient {
+  to {
+    background-position: 200%;
+  }
+}
+
+nav ul li{
+  display: inline;
+}
+
+ul li a{
+  color: black;
+  margin: 10px;
+  text-decoration: none;
+  transition: 0.3s, color 0.3s;
+  display: inline-block; 
+}
+
+ul li a:hover{
+    color: #15daf4;
+    transform: scale(1.1);
+}
+
+.heading{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem ;
+}
+
+.destinations , .Packages , .howitworks,
+.Testimonials , .blog ,.data ,.subscribe ,.contact{
+  margin-bottom: 20px;
+  padding: 20px;
+}
+
+.photos{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 20px;
+  background-attachment: fixed;
+  background-image: url("assets/game-rdr2-red-dead-redemption-2-xbox-one-x-hdr-uhd-4k-photog.jpg");
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+
+}
+
+.photos h1, 
+.photos p {
+  color: white;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.8);
+}
+
+
+.button{
+  background-color: #f24708;
+  padding: 10px 1rem;
+  border: none;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: transform 0.4s ease, background 0.5s ease;
+
+}
+
+.grid{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  padding: 20px;
+  margin-top: 2rem;
+
+}
+.blog .box .button{
+  float: right;
+  color: #259f6f;
+  background-color: white;
+  font-weight: 900;
+}
+
+.box{
+  background-color: #fff;
+  padding-bottom: 2rem;
+  border-radius: 12px;
+  box-shadow: 2.5px 5px rgba(0,0,0,0.1);
+  cursor: pointer;
+  transition: transform 1s ease;
+
+
+}
+
+
+.box:hover{
+  box-shadow: 0 0 1rem red;
+  transform: scale(1.1); 
+  
+}
+
+.box img{
+  height: 60%;
+  width: 100%;
+  border-radius: 12px 12px 0 0;
+}
+
+
+.box h3 ,span{
+  padding: 20px 30px 0 20px;
+  margin: 5px;
+  color: #0d6efd;
+}
+
+.box p{ 
+  padding: 20px 30px 0 20px;
+  margin: 5px;
+  color: #666;
+  font-size: 14px;
+}
+
+.box h4{
+  padding: 20px 30px 0 20px;
+  margin: 5px;
+  color: #d35c17;
+
+}
+
+.box .button{
+  display: flex;
+  flex-direction: column;
+  margin:40px 20px 0 20px ;
+  background-color: #0d6efd;
+
+}
+.button:hover{
+  transform: scale(1.05);
+  background: #f0b505;
+}
+
+.number{
+  width: 45px;
+  height: 45px;
+  background-color: #0d6efd;
+  color: #fff;
+  font-weight: bold;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: auto;
+}
+
+.howitworks .grid{
+  display: flex;
+  justify-content: center;
+}
+
+.howitworks .box{
+  width: 230px;  
+  padding: 1rem;
+
+  text-align: center;
+}
+
+.Testimonials img{
+  display: flex;
+  justify-content: flex-start;
+  border-radius: 50%;
+  height: 200px;
+  width: 200px;
+}
+
+.Testimonials .grid{
+  display: flex;
+  justify-content: center;
+}
+
+.Testimonials .box{
+  width: 350px;
+}
+
+.data .grid{
+  display: flex;
+  justify-content: center;
+}
+
+.data .box{
+  font-size: xx-large;
+  justify-content: center;
+  color: #e20899;
+  width: 230px;  
+  padding: 5px;
+  align-items: center;
+  text-align: center;
+}
+.data .box p{
+  padding: 0;
+}
+.subscribe{
+  background-color: #0d6efd;
+  display: flex;
+  border-radius: 20px;
+  align-items: center;
+  width: 90%;
+  margin: 0 auto;
+}
+
+.subscribes {
+  color: #fff;
+  padding: 10px;
+}
+
+.subs{
+  margin-left: auto;
+}
+
+.subs input{
+  padding: 10px 1rem;
+  border-radius: 20px;
+  border: none;
+
+  width: 200px;
+}
+
+
+
+.contact-me{
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  background-color: #fff;
+  box-shadow: 10px 10px 10px 10px rgba(0,0,0,0.1);
+  padding: 2rem;
+  border-radius: 20px;
+  width: 500px;
+}
+
+.contact-me input, .contact-me textarea{
+    padding: 1rem;
+    border: 1px solid black;
+    border-radius: 10px;
+    font-size: 1rem;
+}
+
+.container_contact{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 3rem;
+
+}
+
+.contact_map img{
+
+  width: 500px;
+  border-radius: 10px;
+}
+
+.footer {
+  margin-top: 40px;
+  background: #282626;
+}
+
+.container_grid {
+  text-align: center;
+  display: grid;  
+  grid-template-columns: repeat(4, 1fr);
+  padding: 20px;
+}
+.contact_map .button{
+  position: relative;
+  bottom: 20px;
+  right: 130px;
+}
+
+
+.list{
+  list-style: none;
+  margin: 0;
+  padding: 0; 
+}
+
+.list a{
+  color: #fff;
+}
+
+.colorss h3{
+  color: orange;
+}
+
+.bottom{
+  padding: 1px 0;
+  text-align: center;
+  color: #798597;
+}
+
+/* 📱 Mobile (max-width: 600px) */
+@media (max-width: 600px) {
+
+  .heading {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+
+  nav ul li {
+    display: block;
+    margin: 8px 0;
+  }
+
+  .photos {
+    height: 60vh;
+    padding: 20px;
+  }
+
+  .grid {
+    grid-template-columns: 1fr !important;
+    padding: 10px;
+  }
+
+  /* Testimonials */
+  .Testimonials .grid {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .Testimonials img {
+    height: 150px;
+    width: 150px;
+  }
+
+  /* Subscribe section */
+  .subscribe {
+    flex-direction: column;
+    text-align: center;
+    padding: 20px;
+  }
+
+  .subs {
+    margin-left: 0;
+    margin-top: 1rem;
+  }
+
+  /* Contact section */
+  .container_contact {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .contact-me, .contact_map img {
+    width: 90%;
+  }
+
+  /* Footer */
+  .container_grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* 📱 Tablet (max-width: 900px) */
+@media (max-width: 900px) {
+
+  .heading {
+    padding: 1rem;
+  }
+
+  nav ul li {
+    margin: 0 5px;
+  }
+
+  .photos {
+    height: 65vh;
+  }
+
+  .howitworks .grid {
+    flex-direction: column;
+  }
+
+  .Testimonials .grid {
+    flex-direction: column;
+  }
+
+  .subscribe {
+    flex-wrap: wrap;
+    padding: 15px;
+  }
+
+  .subs input {
+    width: 150px;
+  }
+
+  .container_contact {
+    flex-direction: column;
+  }
+
+  .contact_map img {
+    width: 80%;
+  }
+
+  .container_grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* 💻 Laptop (max-width: 1200px) */
+@media (max-width: 1200px) {
+
+  .heading {
+    padding: 1.2rem;
+  }
+
+  .photos {
+    height: 70vh;
+  }
+
+  .container_contact {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .contact_map img {
+    width: 400px;
+  }
+
+  .contact-me {
+    width: 400px;
+  }
+}
+
+/* 
+   🖥 Large Screens (min-width: 1400px)
+*/
+@media (min-width: 1400px) {
+
+  .photos {
+    height: 90vh;
+  }
+
+  .contact-me {
+    width: 600px;
+  }
+
+  .contact_map img {
+    width: 600px;
+  }
+
+  .container_grid {
+    width: 80%;
+    margin: auto;
+    grid-gap: 20px;
+  }
+}
